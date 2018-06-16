@@ -14,3 +14,5 @@ Some benchmarks below...<br>
 ### i7 8700K (6c/12t, 4.7GHz)
 ![](https://i.imgur.com/EoxJ4yd.png)<br>
 * 1,004,004 blocks `//set` in 1.34 seconds.
+![](https://i.imgur.com/uOIxalE.png)<br>
+* 256,768,512 blocks `//set` in 172.81 seconds.
