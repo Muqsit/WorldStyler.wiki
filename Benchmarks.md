@@ -6,7 +6,7 @@ Some benchmarks below...<br>
 ![](https://i.imgur.com/2WK1Yc5.jpg)<br>
 * 15,240,720 blocks `//set` in 65 seconds.
 
-### i7 7700K (4c, 8t, 4.7GHz, 256GB SSD)
+### i7 7700K (4c/8t, 4.7GHz, 256GB SSD)
 ![](https://i.imgur.com/qwER08i.png)<br>
 * 29,718,612 blocks `//set` in 16 seconds.
 * 29,718,612 blocks `//replace` in 21 seconds.
