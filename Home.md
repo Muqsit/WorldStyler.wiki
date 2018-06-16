@@ -1,2 +1,2 @@
-To get help with commands, visit the [Commands And Permissions](https://github.com/Muqsit/WorldStyler/wiki/Commands-And-Permissions) page.<br>
-To find out how fast WorldStyler is and why is it so fast, head over to the [Benchmarks](https://github.com/Muqsit/WorldStyler/wiki/Benchmarks) page.
+* To get help with commands, visit the [Commands And Permissions](https://github.com/Muqsit/WorldStyler/wiki/Commands-And-Permissions) page.<br>
+* To find out how fast WorldStyler is and why is it so fast, head over to the [Benchmarks](https://github.com/Muqsit/WorldStyler/wiki/Benchmarks) page.
