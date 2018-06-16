@@ -1,10 +1,15 @@
 WorldStyler iterates over blocks on a much lower level compared to most of the alternatives. It makes use of PocketMine's `SubChunkIteratorManager` and iterates over subchunks to get and set blocks.<br>
 This reduces execution of many unneeded (unneeded in our case) block checks and updates. This also means that setting blocks in an area will NOT schedule any block or neighboring block updates. The block cache and chunk cache of the level the subchunk is in is also not updated everytime a block is set. Rather, it's updated after all blocks have been set.<br>
-Some benchmarks below...<br>
+Some benchmarks (in order of slowest to fastest) below...<br>
 
 ## i3-3220 (2c/4t, 3.3GHz, 2TB HDD)
 ![](https://i.imgur.com/2WK1Yc5.jpg)<br>
 * 15,240,720 blocks `//set` in 65.61 seconds.
+
+## i5-4570T (2c,4t, 3.6GHz, 1TB HDD)
+![](https://i.imgur.com/JDuFlg6.png)<br>
+* 5,658,336 blocks `//set` in 8.18 seconds.
+* 5,658,336 blocks `//replace` in 12.88 seconds.
 
 ## i7 7700K (4c/8t, 4.7GHz, 256GB SSD)
 ![](https://i.imgur.com/qwER08i.png)<br>
