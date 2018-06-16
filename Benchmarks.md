@@ -11,7 +11,7 @@ Some benchmarks below...<br>
 * 29,718,612 blocks `//set` in 16.16 seconds.
 * 29,718,612 blocks `//replace` in 21.99 seconds.
 
-## i7 8700K (6c/12t, 4.7GHz)
+## i7 8700K (6c/12t, 4.7GHz, 240GB SSD)
 ![](https://i.imgur.com/EoxJ4yd.png)<br>
 * 1,004,004 blocks `//set` in 1.34 seconds.
 
