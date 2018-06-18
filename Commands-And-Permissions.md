@@ -14,3 +14,19 @@ Command | Description
 
 #### How to format a `<block>` in the commands?
 `<block>` can be `5:1` or `stone:2` where `5` is a block ID and `:` symbol separates the block ID from the block metadata and `1` and `2` are block metadatas.
+
+#### Asynchronous execution
+Asynchronization lets WorldStyler run the CPU-intensive parts in the background so your server can still respond to players while you're world-editing large areas.
+You can enable asynchronization by default by changing the value of `use-async-tasks` in the config to `true`. Alternatively, you can specify the `--async` flag in your commands.<br>
+For example, these commands will execute `//set` asynchronously regardless of the value of `use-async-tasks`:
+* `//set stone --async`
+* `//set stone --async=true`
+* `//set stone --async=1`
+
+And these commands will execute `//set` synchronously, again regardless of the value of `use-async-tasks`:
+* `//set stone --async=0`
+* `//set stone --async=false`
+
+Specifying an invalid value for `--async` such as `--async=steve` will treat the value of `steve` as `false`.
+
+**The position of command flags doesn't matter. `//set --async=true stone` is the same as `//set stone --async=true`**
