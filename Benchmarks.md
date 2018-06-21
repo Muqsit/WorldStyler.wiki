@@ -11,7 +11,7 @@ Some benchmarks (in order of processors) below...<br>
 * 5,658,336 blocks `//set` in 8.18 seconds.
 * 5,658,336 blocks `//replace` in 12.88 seconds.
 
-## i5-8600K (6c/6t, 4.9GHz, 1TB HDD)
+## i5-8600K (6c/6t, 4.9GHz, 1TB HDD) [UNCONFIRMED]
 ![](https://i.imgur.com/OgWAIUk.png)<br>
 * 1,943,040 blocks `//set` in 1.09 seconds.
 
