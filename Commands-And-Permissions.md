@@ -1,4 +1,4 @@
-All commands are accessible by the server **op**erators by default.
+All commands are accessible by the server **op**erators by default and players with the permission `worldstyler`.
 
 Command | Permission | Description
 -|-|-
